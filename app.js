@@ -1,10 +1,16 @@
+import 'dotenv/config';
+
 import express from 'express'; //import express from node_modules
 const app = express(); //
 const port = process.env.PORT ?? 8080
+app.use(express.json());
 
-import indexRouter from './routers/indexRouter.js'
-app.use(indexRouter);
-import calendarRouter from './routers/calendarRouter.js';
+//Routers
+import healthRouter from './routers/healthR.js';
+app.use(healthRouter);
+import authRouter from './routers/authR.js';
+app.use(authRouter);
+import calendarRouter from './routers/calendarR.js';
 app.use(calendarRouter);
 
 app.listen(port, (error) => {

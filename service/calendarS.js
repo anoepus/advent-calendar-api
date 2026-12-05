@@ -13,11 +13,9 @@ export function getCalendarDay() {
 // boolean that decides if the day provided and the current month of the backend has been unlocked.
 export function isDayUnlocked(day) {
     const localDate = new Date();
-    const fakeMonth = 11
-    console.log("FAKE MONTH IS BEING USED! SWITCH TO LOCALDATE IN PROD!", fakeMonth);
-    const calendarMonth = 11; // 11 = december, array starts at 0
+    const validMonth = 11; // 11 = december, array starts at 0
 
-    return fakeMonth === calendarMonth && localDate.getDate() >= day;
+    return localDate.getMonth() === validMonth && localDate.getDate() >= day;
 };
 // finds a object from the calendarDaysList on provided day (day = id) 
 export function getCalendarDayInfo(day) {

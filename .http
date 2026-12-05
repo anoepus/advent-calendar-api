@@ -7,5 +7,19 @@ GET {{host}}/health
 GET {{host}}/api/calendarDays
 
 ### Calendar date info
-@day = 25
+@day = 5
 GET {{host}}/api/calendarDays/{{day}}
+
+### Auth Token
+GET {{host}}/auth
+gfg_token_header_key: {{login.response.body.token}}
+
+### Login
+# @name login
+POST {{host}}/auth/login
+Content-Type: application/json
+
+{
+	"username": "anoep",
+	"password": "1234"
+}

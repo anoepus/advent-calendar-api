@@ -9,3 +9,7 @@ Advent calendar API built on express 5 in node.js
 
 ### npm dev script
 `npm run dev` runs app.js in nodemon hot reload.
+
+### signup and login requirements
+password = 8 characters
+atleast one uppercase letter, and one number.

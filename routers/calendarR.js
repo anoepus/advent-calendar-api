@@ -1,7 +1,7 @@
 import { Router } from "express";
 const router = Router(); // router function from the express libary.
 
-import { getCalendarDay, isDayUnlocked, getCalendarDayInfo } from "../service/calendarService.js";
+import { getCalendarDay, isDayUnlocked, getCalendarDayInfo } from "../service/calendarS.js";
 // GET current calendar day
 router.get("/api/calendarDays", (req , res) => {
     const calendarDay = getCalendarDay();
