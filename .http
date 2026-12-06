@@ -23,3 +23,13 @@ Content-Type: application/json
 	"username": "anoep",
 	"password": "1234"
 }
+
+### Signup
+POST {{host}}/auth/signup
+Content-Type: application/json
+
+{
+	"email": "test@swag.dk",
+	"username": "test",
+	"password": "Anoep2000"
+}

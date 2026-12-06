@@ -1,4 +1,4 @@
-import { calendarDays } from '../calendarDays.js';
+import { calendarDays } from '../db/calendarDays.js';
 // finds the day localDate on backend determine it is today and returns it to client
 // returns 1 if day isn't unlocked (its not a day in the christmas period). 
 export function getCalendarDay() {
